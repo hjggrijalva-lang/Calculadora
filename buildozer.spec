@@ -51,6 +51,9 @@ android.ndk_api = 21
 # (bool) Automatically accept SDK license agreements
 android.accept_sdk_license = True
 
+# (bool) Skip trying to update the Android sdk
+android.skip_update = True
+
 # (list) The Android archs to build for
 android.archs = arm64-v8a, armeabi-v7a
 
