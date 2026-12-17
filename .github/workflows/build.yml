@@ -5,7 +5,7 @@ on:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
 
     steps:
       - uses: actions/checkout@v4
@@ -44,7 +44,7 @@ jobs:
         run: |
           mkdir -p ~/.buildozer/android/platform
           cp -r /usr/local/lib/android/sdk ~/.buildozer/android/platform/android-sdk
-          ln -s ~/.buildozer/android/platform/android-sdk/cmdline-tools/latest ~/.buildozer/android/platform/android-sdk/tools
+          ln -sfn ~/.buildozer/android/platform/android-sdk/cmdline-tools/latest ~/.buildozer/android/platform/android-sdk/tools
           yes | ~/.buildozer/android/platform/android-sdk/tools/bin/sdkmanager "build-tools;34.0.0" "platforms;android-34"
 
       - name: Build with Buildozer
