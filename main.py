@@ -9,11 +9,13 @@ from kivy.uix.button import Button
 from kivy.graphics import Color, RoundedRectangle, Rectangle, Line
 from kivy.core.window import Window
 from kivy.animation import Animation
+from kivy.utils import platform
 from kivymd.uix.label import MDLabel, MDIcon
 from kivymd.uix.button import MDIconButton
 
-# Tamaño tipo teléfono para pruebas en computadora (puedes comentarlo en Android)
-Window.size = (375, 780)
+# Tamaño tipo teléfono solo para pruebas en computadora (se ignora en Android)
+if platform != "android":
+    Window.size = (375, 780)
 
 
 class BotonCircular(Button):
