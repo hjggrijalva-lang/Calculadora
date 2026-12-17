@@ -19,7 +19,7 @@ source.include_exts = py,png,jpg,jpeg,kv,atlas
 version = 0.1
 
 # (list) Application requirements
-requirements = python3==3.11.6,kivy==2.3.0,kivymd==1.2.0,pillow,cython==0.29.36
+requirements = python3==3.11.6,hostpython3==3.11.6,kivy==2.3.0,kivymd==1.2.0,pillow,cython==0.29.36
 
 # (str) Presplash of the application
 presplash.filename = %(source.dir)s/calcu.jpeg
